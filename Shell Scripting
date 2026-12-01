@@ -1,14 +1,14 @@
 Today we will be learning about the Shell scripting 
 Topic of linux Volume management today, Shell Scripting for devops
 
-we learnt about the if conditions and loops too , now we are goignt o learn more about in depth fro this week compulsary i have to comeplete the Scripting
-by the 29th october
+we learnt about the if conditions and loops too , now we are goign to learn more about in depth for this week compulsary i have to comeplete the Scripting
+by the 30th october
 shell scripting is collection of shell commands we will make executable for kernel and it works there
 
-Then vim hello.sh ( if we use the vim it create the file and extention is .sh) why cant we use touch if we vim editor will open and it will create the file and editor too
+Then vim hello.sh ( if we use the vim it create the file and extention is .sh) why cant we use touch if we use vim editor will open and it will create the file and editor too
 if i want use the print then i use echo it will printwhatever it will print it 
-if i want to run the i want the same through shel scripting 
-i willl edit the vim by entering echo "hello dosto ka file  and then i enter the ls-l we will be seeing the files
+if i want to run the i want the same through shell scripting 
+i willl edit the vim by entering echo "hello dosto ka file"  and then i enter the ls-l we will be seeing the files
 i want ot give now can i execute it now we have to run chmod 774 then i search the chmod 764 hello.sh (its fiel name )
 then i will search with ls-l it will give file in green color
 now i can exeucte how we will do ,/hello.sh ( we will be printing the )ls
@@ -17,13 +17,13 @@ now i just wanna do scripts then we will using the techinique
 we need to write if i want to edit then same way edit it in same way 
 based on scripts we will write when we write something in shell scripting we write the information 
 by default : SH  ubuntu : bash : if we need to mention which we are using the shell 
-#!/bin/sh Shebang 9 we write becuase the kernal will easily come to know for whhc the scripting is written 9by defauly SH)
+#!/bin/sh Shebang 9 we write becuase the kernal will easily come to know for which the scripting is written (by defauly SH)
 
 #!/bin/bash
-now i want to learned how to add the small
+I learned the things in small
 looking the things in big picture 
 env if i search printenv it will give all details of all the enviornment 
-when you want ot check the curren user is By search doing Echochmo "current user is $user" then you will see
+when you want to check the current user is By search doing Echochmo "current user is $user" then you will see
 now we are going to see COnstant and variable 
 constant means which cant be changed varibale means it alwasy changesa s per the requirement 
 i can define 
@@ -84,7 +84,7 @@ do
 done
 
 we have  python for devops azure with devops we have 
-21st videous i am goign to see today 
+21st videous i am going to see today 
 shell scripting  Baics , variables, constants, user input, if conditions - [], fi , pacakage installer sciprts we will be seeing the loops,
 arguments, functions, error handling, awk, sed,grp.find and its usage in shell scirpt (we will doing the project 
 server backup& dump-log rotation,
@@ -95,13 +95,13 @@ do
 echo $i
 done
  we have diffrent wasys to write for loops 
- for example i cant write as fir car in audi bmw maruti porche
+ for example i cant write as for car in audi bmw maruti porche
  do echo $car
  done  
  i log in and created vm and running we will connecting with SSH in AWS we will be creating the EC2 instance same are both now i will be creating the server back up is compulsary we need to learn 
  shell scripts when we write $>./hello.sh for terminal its an argument (hello.sh) hello.sh(S0) remaesh($1) rajes($2)
  now i am doing s$1,S2,S3 are (to access the shell scripts we write $0,S1,) we will update  
- 764 we will nbe using the because we can give permissiont o all the user owner will give all the access, not to users
+ 764 we will nbe using the because we can give permission to all the user owner will give all the access, not to users
 first create the vim folder name with sh then edit the file 
 mention the above content 
 i/bin/bash
@@ -118,15 +118,137 @@ echo "doesnt exists"
 fi
 now i understood how to do loops and if and pacakge installing 
 
-Now i will be understaing the functions ( we can make anythign reusable) 
+Now i will be understaing the functions ( we can make anything reusable) 
 whenever you use function you need to call then only you can do call them 
 
+30nov (loops )
+
+i created the 5 files now i want it to itterrate 
+
+for file in ./*
+do
+
+    echo $file
+
+done
+whenever we 
+
+fucntion is we have curly brackets if we use repeatedly we will use the same so we need to call compulsary 
+we have arguments too
+clear
+now i am doing the username with password and along with that i am adding the if condition in to it, so if user exists it need to go to dev.null and and user anme exist you need to say as exist
+#!/bin.bash
 
 
+<< usage 
+
+- take user name as input
+- take password as input
+- create the user
+ 
+usage
+
+read -p "enter the user name" username
+read -p "enter the password" password
+
+if id "$username" &>/dev/null; then
+      echo "the user $username exists."
+      exit 1
+
+else
+
+   echo "the $username doesnot exist and will be created ........."
+fi
+
+sudo useradd -m username -p password
+
+echo "user $username added successfully"
+
+you want to use the , add user one 
+
+ERROR HANDLING :if we enter the this and run the ./file name we will see it again if we run it will thow an error because the file already exists
+to avoid such thing we will be adding something , if you need to mention as Set -e 
+
+<< Usage 
+creating the folder
+
+Usage
+
+mkdir josh
 
 
+echo "do production work"
 
+every error need to be handeled diffrently {MKDIR. Disknot mounted}
+fallback how we are gonna do  || echo  "file bani tho already hu, ya kuch issue hua "
+try by doing <TRY> ||<CATCH>
+set -e
+touch new fi.txt && echo "file bangai" || {echo "file error,ya kuch nai"; echo "yar sachi mae nai arreah";}
+touch will not give an error it will override
 
+understand the AWK(its an programming lauguage,search df -h you will see all the tbale detials size,used availed,used and mount if i want ot see 
+the details of only ( df -h | awk {'print $1,$2.$4'} )
+agar apka liyeah kuch detail seperatly then we use this details 
+if you want to get the details of first then enter awk file name head  ( head -5 file name) you will get the frist if you enter tail then you will recieve last one
+if you to check the colums  awk {'print $1'} file name
+awk {'print $1,$2,$,$9,} zookeeper.log |head -5 
+i have 2000 lines file now 
+awk "nr<+5 {print S1,S2}' file name  (NR number of rows)  $1 means colum 
+if i want ot get the error of 2015 29th date  then we need to AWK "S1== "2015-07-29" {print $1.$3}' zookeeper.log
+
+print karna ka liyeah folwer brackets set karna padtha yaad arkho , mainly if you need details seperately from files
+if i want to get the error logs of the particular file from that date will warning and make them in on log and share with developer then ernter the
+awk '/WARN/ && $1=="2015-07-29" {print $1.$2}' zookeeper.log > july -29-warning-logs.log
+then do ls and do cat you can see that 
+cat /etc/passwd (we will get the iformation
+now we can also check df -free i have created and learned the AWK finally 
+
+BACKUP and rotation today i am going to learn what does it mean
+when you backup then each day then the file will be more so we do compress using zip
+still if u for an year the solustion is rotation (last 5 days we can keep days in automatic way)
+<< readme 
+this is the script fro backup with 5 day rotation
+useage:
+./backup.sh <path to your backup source>
+readme
+
+function display_usage {
+echo "usage: ./backup.sh <pathto your backup folder>"
+}
+if {$# -eq )}; then
+        dispaly_usage
+
+fi
+$# will let you know how the arguments work 
+so i give 700 backup.sh create the backups folder then 
+pwd 
+
+thencreate backup function i will be writeing 
+Fi source_dir=$1
+   timestamp=$( date "+%Y-+%M ---wrtitetill secounds')
+   backup_dir=$2 
+
+function create_backup {
+   zip -r ${backup_dir}/backup_${source_dir}.zip ${source_dir}
+echo "backup geenrated successfully for ${timestamp }
+
+}
+
+if you want to know the lastest then enter ls -t
+
+function perform_rotation{
+backups+$(ls -t "#)
+
+you want to delete then listslicing or then we will be entering the 
+backups_to_remove=("${backups[@]:5}")
+}
+
+for backup in "${nbackups_to_remove[@]}";
+do 
+          rm -f ${backup}
+its all manually i have performed
+
+ now we will be doign one chrontab(you can find this in crontab.guru you just copy and paste in )
 
 
 
