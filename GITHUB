@@ -1,0 +1,48 @@
+2nd Dec 27 video
+I am going to learn about the github and gitlab
+file system vs vcs
+git commands( git init, git status,git add,git config,git commit and git rm )
+tracking a file to git branching (DOne)
+Branching (git branch,git checkout-b,git checkout, git switch)
+push/pull to github
+clone vs fork
+why linux ?
+linus Torwad has introduced the linux 
+problem being an developer you will be creating version by version so it get more , to control a system so he created the GIT(globa infromation tracker)
+you create a repository you want to track it git ,the from the file system a git repsository you need to create and add into the repository
+filed removed from filesystem can you recover it , if file is maintained in version control then you can recovered( restored)
+version control can keep track of the who has edited the file
+can create versions in same file maintain history of version using Hash,
+you need to install the sudo apt install git check the version of Git hub
+you need to keep file in 
+you need to then enter the git init then you it will refelct as intitailised empty git repository in  path 
+then do ls and to see the hidden folders please enter the LS -a you will be seeing the hidden paths 
+to check the status of git 
+you will be finding the file system in version control system as untracked staged and Trackedtouch
+to track the things correctly so we do created the raj and simran txt folders
+from untracked to staged file we need to staged for doing that we need to ADD it txt file npw you can see from un
+from stage to unstage the command is git rm --cached filename
+if you wanna add from unstage to stage then git add file name check the status by git status
+now the step is commitment then repository it will keep track it the command is git commit
+Git commit -m "reason " check the status  
+whenever you want to see search by doing git log ( compulsary we need to add the global user git folder )
+
+NOW BRANCHING Strategy now 
+
+Master Branch ( master branch )
+folder create, then git init and then add 
+git checkout -b dev (branch created) whatever changes you  have done alter after this path you will be in that folder 
+HEAD indiates the whihc latest chnge your done 
+git checkout master ( you will be switching to master branch )
+if branch aleady created no need to add -b
+Git branch you will see how many where are you ( Git switch means froma  to b it goes ) git checkout -b means
+git is local so we have different gitlhub (opensource,code sharing and colloborations)
+BitBucket (enterirsaes) git lab(AWS KA HY) (devscops, ai software build & deploy) Azure repoes(MICrosoft ka hy)
+
+ Better learn about the GITHUB mostly used
+
+
+
+
+
+
