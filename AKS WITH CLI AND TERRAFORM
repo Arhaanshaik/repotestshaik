@@ -1,0 +1,28 @@
+AKS has mostly in the service
+basics,networkign,authentiactionmnodes pools, intergrations
+BAsics (it includes kuberneetesi version, zones, and region selection)
+NOde pools ( SYstem node pool, user ndoe pools, and virtual node pools)
+System node pools are related for system rekated worloads like kube system,system realted things in system node pools
+Authentication I need to use system-assigned managed identity
+or service principle.So, recommended to use system-assigned managed identity.
+ this is a default setting enabled
+by default whenever you create a AKS cluster.You need it or not is your choice(RBAC)
+and 99.99% our choice is to enable Kubernetes RBAC,for effective management of role-based access control for the Kubernetes resources.
+AKS managed AD its iption in our demo we are enebling it (it alwasy good to integrate recommeded, drwaback is once enableed it you cannot be re-enable 
+Networking (Azure CNI always use )
+Loadbalancer : we have lot of optiosn we can do here in the more outage when you outbound it major we face lot of challenges we need to inegrate correctlythere comes the S-net concept )
+we need to be Snet outbound ips we need to decided
+public and private cluster(kubectl command to run public then use it , if not use priavte (restrict access/priavte ) to save gaurd your clsuter
+INTEGRATIONS
+containers registery , (we already registered the axute container registery with service principle in ACR serssion)
+when creation of clsuter itself you can create registery at that time no need to og the service princliple 
+Azure monitoting 
+Azre policy(its an super super mostly in banking azure policy is not required to create during the clsuter creation)
+Additional stuff , creating the 
+the above is context digram of the aks
+ if you want your Azure AKS cluster to be created by default its own virtual network and default subnet,virtual subnets it can create.
+ in side the azure virtual network we need to create the aks csuter, aks default  subnets,network, node pool, linux its alwasy the existing one in production
+ VN, DSUBNET,VIRTUALNODES SUBNETS, SSH PUBLIC KEY
+ AKS  CLUSTER Create windows, linux,usernode pool and virtual nodes deploy apps to all the 4 nodes pools using k8.s node selctor concepts
+ whenever you create the windows nodess ensure you need to create the username adn passowrd it compulsary
+ 
