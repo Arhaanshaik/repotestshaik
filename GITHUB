@@ -6,6 +6,7 @@ tracking a file to git branching (DOne)
 Branching (git branch,git checkout-b,git checkout, git switch)
 push/pull to github
 clone vs fork
+Rebase
 why linux ?
 linus Torwad has introduced the linux 
 problem being an developer you will be creating version by version so it get more , to control a system so he created the GIT(globa infromation tracker)
@@ -31,18 +32,41 @@ NOW BRANCHING Strategy now
 
 Master Branch ( master branch )
 folder create, then git init and then add 
-git checkout -b dev (branch created) whatever changes you  have done alter after this path you will be in that folder 
-HEAD indiates the whihc latest chnge your done 
-git checkout master ( you will be switching to master branch )
+"git checkout -b dev" (branch created) whatever changes you  have done alter after this path you will be in that folder 
+HEAD indiates the which latest chnge your done 
+"git checkout" master ( you will be switching to master branch )
 if branch aleady created no need to add -b
-Git branch you will see how many where are you ( Git switch means froma  to b it goes ) git checkout -b means
+"Git branch" you will see how many where are you ( Git switch means froma  to b it goes ) git checkout -b means
 git is local so we have different gitlhub (opensource,code sharing and colloborations)
 BitBucket (enterirsaes) git lab(AWS KA HY) (devscops, ai software build & deploy) Azure repoes(MICrosoft ka hy)
 
  Better learn about the GITHUB mostly used
 
+i want to ping the file from github now i am to make clone of the got to HTTPS first check status wether any repository you should be able to see 
+so i created the file in local i want it push in it know as git push origin
+to check the file where exactly it there by doing "git remote -v" you see origin there you need to 
+git push origin then it moves from remote to 
+now whenever you push it is ask the authorised key or password so we dont have exatly it will be not secure 
+[ost to it we need to go root auser and enter the cd .ssh then enter ls
+if you want to create the authorised keys you need enter the SSH-keygen then do ls ( the key will pricate key ,public key remote par)
+then enter the cat id then copy it so to user seeting sin git hub account then u see ssh and gpg setting and then give title ec23 key and the use authantication git hub i will give public key 
+to securely you want to conenct we use the ssh 
+i want to change the origin to SSH then enter the Set-url origin copy pase the SSH copied thing in clone  and then enter the git remote -v
+next you need to push it by entering git push origin
+if i want to create fiel in remote then i did commit in main branch , is it in local no 
+if existing repository you wan tot bring from git pull 
+git pull origin man (
+remote say local ma lekar anney we do git pull origin main or brnach 
+if vise versa case then you enter the git push origin main
 
+if i want to add this to new repository other way is go to code and then select the https and then then past it in command line so i wan to give the access but i dont have it so what i will create the PAT go to seetting , developer settingscreate it and save it once click the generate token 
+once you recieved save it securly and then paste it git remote add origin https/:<PAT>@paste the url
+mostly in comapnies they use the RBAI 
+then next step is git pull origin faile name(When local and remote things are diffrent then things will conflict,there is way to do it however but u need to make few changes
+its know as rebase( if twobranches and other one is main i want to make the thigns in as rebase )
+git rebase main 
 
-
+fork means you want to copy the fiel from one git huba ccount to other githubaccount
+in orginal file is changed can the fork one will be seen details it no however if you click sync fork then u can see the same changes in the reposiotry
 
 
